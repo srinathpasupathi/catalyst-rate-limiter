@@ -29,7 +29,7 @@ A rate limiter for Node functions on Catalyst by Zoho, in one file, with a demo 
 - Always give the scope to `zcAuth.init`. Always pass the app to the service class, so calls run with the scope you chose.
 - A conditional UPDATE is not a lock; use an insert into a unique column.
 - The SDK can send a write again after a connection error, so `DUPLICATE_VALUE` can be about your own row. Read the row and compare `token`.
-- By default, a SELECT returns at most 300 rows by default. `LIMIT` counts from 1. Numbers come back as strings.
+- By default, a SELECT returns at most 300 rows. `LIMIT` counts from 1. Numbers come back as strings.
 - Cache has no call in the SDK that adds to a number. Its expiry is in whole hours.
 - `INVALID_ID` can also mean that the table is missing.
 - `x-forwarded-for`: only the last entry comes from Catalyst.

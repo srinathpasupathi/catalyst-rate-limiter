@@ -94,7 +94,7 @@ You need a Catalyst project, Node 24 and the Catalyst CLI (`npm install -g zcata
 
    [Is Unique cannot be added later](https://docs.catalyst.zoho.com/en/cloud-scale/help/data-store/columns/), and `exact` does not hold without it. Remove all permissions of the App User role on the table: only the function needs it.
 
-2. Link the folder to your project. Keep the existing `catalyst.json` if it asks.
+2. Link the folder to your project. Check afterwards that the content of `catalyst.json` is unchanged. The project ID is in the [General settings](https://docs.catalyst.zoho.com/en/getting-started/set-up-a-catalyst-project/general-settings/) of your project, and the org ID is part of the [console URL](https://docs.catalyst.zoho.com/en/getting-started/catalyst-organizations/).
 
    ```sh
    catalyst init --org YOUR_ORG_ID -p YOUR_PROJECT_ID -ni
