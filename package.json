@@ -1,0 +1,12 @@
+{
+  "name": "catalyst-rate-limiter",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm ci --prefix functions/limited_api",
+    "new-key": "node scripts/new-key.js",
+    "burst": "node scripts/burst.js",
+    "test": "node --test test/*.test.js"
+  }
+}

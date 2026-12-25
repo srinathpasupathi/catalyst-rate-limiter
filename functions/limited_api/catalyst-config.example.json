@@ -1,0 +1,15 @@
+{
+  "deployment": {
+    "name": "limited_api",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "CALLER_KEYS": "shop:replace-with-the-hash-from-npm-run-new-key",
+      "CLEANUP_KEY_HASH": "replace-with-the-hash-from-npm-run-new-key",
+      "RATE_LIMIT": "5",
+      "WINDOW_SECONDS": "60",
+      "WHEN_DOWN": "refuse"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

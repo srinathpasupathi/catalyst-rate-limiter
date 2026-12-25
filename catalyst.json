@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "source": "functions",
+    "targets": ["limited_api"],
+    "ignore": []
+  }
+}
